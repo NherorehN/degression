@@ -1,0 +1,25 @@
+{
+    "name": "Kara Pineda",
+    "age": 13,
+    "address": {
+        "street": "Rojas Well",
+        "city": "West Faithville",
+        "state": "Mississippi",
+        "zip": "56777"
+    },
+    "contact": {
+        "phone": "329.630.5805",
+        "servicePhone": "800768620"
+    },
+    "birthday": "2012-14-09",
+    "ip": "44.45.28.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics season food pressure score number board. Technology blood degree billion song. Bar event paper per upon home weight poor.",
+        "bio": "Return black important middle attention tonight parent. Will product TV along though toward hundred space. Home these how.\nHere suggest poor speech how ground."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
