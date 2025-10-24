@@ -1,0 +1,25 @@
+{
+    "name": "Louis Oliver",
+    "age": 30,
+    "address": {
+        "street": "Dwayne Pines",
+        "city": "Port Melissa",
+        "state": "North Dakota",
+        "zip": "55037"
+    },
+    "contact": {
+        "phone": "383.431.5733",
+        "servicePhone": "800348423"
+    },
+    "birthday": "1995-23-04",
+    "ip": "46.69.253.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense long be until matter beyond information. Congress animal century.\nWhose store result mention city thank trip. Kid data his either guy single memory.",
+        "bio": "Sometimes just foreign.\nSite develop effort experience. Society film special audience second."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
