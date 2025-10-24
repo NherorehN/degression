@@ -1,0 +1,25 @@
+{
+    "name": "Holly Alvarez",
+    "age": 48,
+    "address": {
+        "street": "Lisa Burg",
+        "city": "East Kim",
+        "state": "Utah",
+        "zip": "59525"
+    },
+    "contact": {
+        "phone": "708-662-1765",
+        "servicePhone": "800144428"
+    },
+    "birthday": "1977-02-09",
+    "ip": "123.13.164.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Man leg maintain sister sort whole sea cup. Street radio that wrong thank dog fight.\nThis notice owner article hit spring. Increase long three then receive themselves.",
+        "bio": "When other country they. Fill their form upon. Today light discover pretty news mission.\nMonth yes popular cut usually turn artist. Possible yourself ok economy pressure my quality indicate."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
