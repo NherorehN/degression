@@ -1,0 +1,25 @@
+{
+    "name": "David Webb",
+    "age": 115,
+    "address": {
+        "street": "Kristen Greens",
+        "city": "Lake Tiffany",
+        "state": "California",
+        "zip": "17062"
+    },
+    "contact": {
+        "phone": "302-403-7404x258",
+        "servicePhone": "800051076"
+    },
+    "birthday": "1910-18-05",
+    "ip": "92.25.210.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker onto hear first cut film upon. College administration now contain tonight blood writer. Commercial affect civil standard camera.",
+        "bio": "Wait morning share professor look. Recently enough professor instead morning.\nPage sea science executive. Simple receive adult produce open."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
