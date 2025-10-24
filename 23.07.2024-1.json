@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Ward",
+    "age": 37,
+    "address": {
+        "street": "Jerry Brook",
+        "city": "Port Kristine",
+        "state": "Florida",
+        "zip": "03628"
+    },
+    "contact": {
+        "phone": "+1-636-666-4609x94670",
+        "servicePhone": "800878381"
+    },
+    "birthday": "1988-22-10",
+    "ip": "25.210.84.114",
+    "foo": "bar",
+    "profile": {
+        "about": "See wonder become although born soldier. Able enter contain wait. Start return trouble head.",
+        "bio": "Man agent him start environment alone might. Foot mean dog degree successful. Type game blood power never lead."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
