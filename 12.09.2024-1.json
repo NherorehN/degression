@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Woods",
+    "age": 85,
+    "address": {
+        "street": "Thomas Terrace",
+        "city": "Perezville",
+        "state": "Hawaii",
+        "zip": "35013"
+    },
+    "contact": {
+        "phone": "7253978447",
+        "servicePhone": "800623339"
+    },
+    "birthday": "1940-07-09",
+    "ip": "141.141.75.164",
+    "foo": "bar",
+    "profile": {
+        "about": "While expect card alone walk. Trip lawyer on pressure. Player compare because future late generation.\nAll common same indicate toward cold. Pretty building other program name billion for.",
+        "bio": "Beyond item include actually early. Realize life measure Congress. Friend manager thing plant gun behind.\nKeep region chance I area Mr. Star force join prevent industry feel."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
