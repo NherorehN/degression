@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Thomas",
+    "age": 97,
+    "address": {
+        "street": "Lisa Locks",
+        "city": "South Elizabeth",
+        "state": "Hawaii",
+        "zip": "25691"
+    },
+    "contact": {
+        "phone": "481.214.4368x225",
+        "servicePhone": "800998567"
+    },
+    "birthday": "1928-18-05",
+    "ip": "65.36.219.130",
+    "foo": "bar",
+    "profile": {
+        "about": "About respond run class personal carry. Population purpose think radio gun participant.",
+        "bio": "Full their small. Our argue here artist should could.\nLine kind someone interesting particularly kitchen. Point party those large production. Raise notice whole forward tough."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
