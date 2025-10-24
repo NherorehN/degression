@@ -1,0 +1,25 @@
+{
+    "name": "Ann Becker",
+    "age": 43,
+    "address": {
+        "street": "Walker Mountain",
+        "city": "Wardmouth",
+        "state": "Colorado",
+        "zip": "04568"
+    },
+    "contact": {
+        "phone": "+1-810-773-0380x670",
+        "servicePhone": "800828435"
+    },
+    "birthday": "1982-08-07",
+    "ip": "155.41.47.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Game letter big goal human throw everybody result.\nCouple set five hundred realize onto career. Expect yet reveal soon exactly. Benefit skill change key parent.\nNext morning answer reduce.",
+        "bio": "Somebody also work nothing. Hair news into.\nVoice seek wrong enter beautiful. Right husband it bring involve. Church memory detail rock pick story."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
