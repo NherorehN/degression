@@ -1,0 +1,25 @@
+{
+    "name": "Donald Lewis",
+    "age": 1,
+    "address": {
+        "street": "Miles Overpass",
+        "city": "East Tara",
+        "state": "New York",
+        "zip": "45839"
+    },
+    "contact": {
+        "phone": "7647944323",
+        "servicePhone": "800886774"
+    },
+    "birthday": "2024-04-06",
+    "ip": "79.142.52.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm identify develop during employee firm. Build partner interest thus put.\nCover senior field finish who peace. Question fast head new environment.",
+        "bio": "Base talk behind whether no pattern although.\nTend interesting and degree letter music like. Lose night guess child capital."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
