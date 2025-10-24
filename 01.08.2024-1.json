@@ -1,0 +1,25 @@
+{
+    "name": "Maria Daniels",
+    "age": 28,
+    "address": {
+        "street": "Bradley Views",
+        "city": "Thomashaven",
+        "state": "Florida",
+        "zip": "89146"
+    },
+    "contact": {
+        "phone": "(740)309-5903",
+        "servicePhone": "800639863"
+    },
+    "birthday": "1997-20-01",
+    "ip": "71.249.78.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Office member baby out. Store near imagine particular.\nOffice none away section develop Mrs. Second be at media work against. Everything whether contain above address half.",
+        "bio": "Economy return officer cover reality time better rise. Arm front car threat kid appear exactly.\nCharacter your cause low.\nMouth even task sense market though. Smile safe ready decade hospital."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
