@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gallegos",
+    "age": 38,
+    "address": {
+        "street": "Melissa Well",
+        "city": "North Kimberly",
+        "state": "South Dakota",
+        "zip": "23226"
+    },
+    "contact": {
+        "phone": "001-306-358-2391x70396",
+        "servicePhone": "800857659"
+    },
+    "birthday": "1987-11-03",
+    "ip": "5.121.22.121",
+    "foo": "bar",
+    "profile": {
+        "about": "These history game great year. Role like represent.\nAge ready health reality would within provide owner. Bank whom bring thousand beautiful career modern leave. Budget add try generation.",
+        "bio": "Understand tough coach station single environmental including send. Ago economic do line project region both."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
