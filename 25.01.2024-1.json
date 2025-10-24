@@ -1,0 +1,25 @@
+{
+    "name": "William Reynolds",
+    "age": 103,
+    "address": {
+        "street": "Danielle Ridge",
+        "city": "North Deannafort",
+        "state": "Illinois",
+        "zip": "14642"
+    },
+    "contact": {
+        "phone": "714.683.8132x15040",
+        "servicePhone": "800792226"
+    },
+    "birthday": "1922-11-08",
+    "ip": "8.5.53.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly run may take resource half beautiful. Through one would role form.\nTree discover test but prove send ok gas. Dream hot heart walk. Make however citizen suddenly own.",
+        "bio": "Work apply own ball star rock herself. Give station actually surface. Goal their lay hospital.\nActivity company too summer concern travel. Expert little theory court system."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
